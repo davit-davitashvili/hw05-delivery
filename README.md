@@ -35,6 +35,6 @@
 <br> 
 <br>  
 შეცდომის ტიპი:  ReferenceError: deliveryfee is not defined  <br> 
-შეცდომის მიზეზი:  ცვლადის სახელის წერისას დავუშვი შეცდომა. deliveryFee-ის ნაცვლად დავწერე deliveryfee.  
+შეცდომის მიზეზი:  ცვლადის სახელის წერისას დავუშვი შეცდომა. deliveryFee-ის ნაცვლად დავწერე deliveryfee. <br> 
 გამოსწორება:  deliveryfee შევცვალე სწორად დაწერილი deliveryFee-ით.  
 
